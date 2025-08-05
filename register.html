@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Document</title>
+    <link rel="stylesheet" href="./css/register.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css"
+    />
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/js/bootstrap.min.js" />
+  </head>
+  <body>
+    <a href="index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i>
+    </a>
+    <section>
+      <div class="container">
+        <div class="register-container">
+          <h4 class="fw-bold text-center mb-4">Create Account</h4>
+          <form action="" class="register-form">
+            <label for="fname">First name</label>
+            <input
+              type="text"
+              name="fname"
+              id="fname"
+              placeholder="First name"
+            />
+             <p id="userErr" class="error"></p>
+            <label for="lname">Last name</label>
+            <input
+              type="text"
+              name="lname"
+              id="lname"
+              placeholder="Last name"
+            />
+             <p id="userErr" class="error"></p>
+            <label for="email">Email/Number</label>
+            <input
+              type="email"
+              name="emailid"
+              id="email"
+              placeholder="Enter Email Address"
+            />
+            <p id="emailErr" class="error"></p>
+            <label for="pwd">Password</label>
+            <input
+              type="password"
+              name="pwd"
+              id="pwd"
+              placeholder="Enter Password"
+            />
+            <p id="pwdErr" class="error"></p>
+            <label for="cpwd">Confirm Password</label>
+            <input
+              type="password"
+              name="cpwd"
+              id="cpwd"
+              placeholder="Confirm Password"
+            />
+             <p id="cpwdErr" class="error"></p>
+            <input type="checkbox" name="tc" id="tc" />
+            <label for="tc"
+              >Accept all the
+              <a href="#" class="text-decoration-none"
+                >terms & conditions</a
+              ></label
+            >
+            <input type="submit" value="Sign Up" class="submitButton" />
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

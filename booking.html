@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking Document</title>
+    <link rel="stylesheet" href="./css/booking.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css"
+    />
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/js/bootstrap.min.js" />
+  </head>
+  <body>
+     <a href="index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i>
+    </a>
+    <section>
+      <div class="container">
+        <div class="booking-container">
+          <h4 class="fw-bold text-center mb-4">
+            Book Car Service with Approved Garages
+          </h4>
+          <form action="" class="register-form">
+            <div class="row book-form">
+              <div class="col-md-6">
+                <input
+                  type="text"
+                  name="fname"
+                  id="fname"
+                  placeholder="First name"
+                />
+                <p id="userErr" class="error"></p>
+              </div>
+
+              <div class="col-md-6">
+                <input
+                  type="text"
+                  name="lname"
+                  id="lname"
+                  placeholder="Last name"
+                />
+                <p id="userErr" class="error"></p>
+              </div>
+
+              <div class="col-md-6">
+                <select id="brands" name="select-brands" class="brands-name">
+                  <option selected disabled>Select a Brands...</option>
+                  <option value="HONDA">HONDA</option>
+                  <option value="HYUNDAI">HYUNDAI</option>
+                  <option value="TATA">TATA</option>
+                  <option value="TOYOTA">TOYOTA</option>
+                  <option value="AUDI">AUDI</option>
+                  <option value="BMW">BMW</option>
+                  <option value="BANTLEY">BANTLEY</option>
+                  <option value="FERRARI">FERRARI</option>
+                  <option value="JAGUAR">JAGUAR</option>
+                </select>
+              </div>
+
+              <div class="col-md-6">
+                <input
+                  type="text"
+                  name="brand-name"
+                  id="brand-name"
+                  placeholder="Enter Car Model"
+                />
+              </div>
+
+              <div class="col-md-6">
+                <select
+                  id="services"
+                  name="select-service"
+                  class="services-name"
+                >
+                  <option selected disabled>Select Service</option>
+                  <option value="Car Repair and Services">
+                    Car Repair and Services
+                  </option>
+                  <option value="Car Windshield Replacement">
+                    Car Windshield Replacement
+                  </option>
+                  <option value="Car Battery Replacement">
+                    Car Battery Replacement
+                  </option>
+                  <option value="Car Cleaning">Car Cleaning</option>
+                </select>
+              </div>
+
+              <div class="col-md-6">
+                <input
+                  type="text"
+                  name="service-name"
+                  id="service-name"
+                  placeholder="Contact Number"
+                />
+              </div>
+
+              <div class="col-12">
+                <textarea
+                  name="fulladd"
+                  id="fulladd"
+                  cols="65"
+                  rows="5"
+                  class="text-add text-muted"
+                >
+                Please Type your Full Address</textarea
+                >
+              </div>
+            </div>
+           
+           
+          </form>
+           <a href="success.html" class="book-now text-decoration-none text-center"> Book Now</a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>spares Document</title>
+    <link rel="stylesheet" href="./css/spares.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css"
+    />
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/js/bootstrap.min.js" />
+  </head>
+  <body>
+    <header>
+      <div class="bg-dark py-2 top-bar">
+        <div
+          class="container d-flex justify-content-between align-items-center gap-lg-4"
+        >
+          <span><i class="fa-solid fa-square-xmark bg-white"></i></span>
+          <span class="text-white">Download Our App</span>
+          <span
+            ><button class="btn bg-primary px-4 text-white">
+              Install
+            </button></span
+          >
+        </div>
+      </div>
+
+       <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="#">
+            <img
+              src="./Image/Group 1707487226.png"
+              alt="Logo"
+              width="50"
+              class="me-2"
+            />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-between"
+            id="navbarMenu"
+          >
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="service.html">Service</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="spares.html">Spares</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-2">
+              <button class="btn btn-sm bg-light">
+                <i class="fas fa-search"></i>
+              </button>
+              <a href="#" class="position-relative text-dark fs-5">
+                <i class="fas fa-shopping-cart"></i>
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark text-white"
+                  style="font-size: 10px"
+                  >0</span
+                >
+              </a>
+              <a
+                href="login.html"
+                class="btn bg-primary text-white px-3 log-btn"
+                >Login</a
+              >
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="spare-banner">
+        <div class="container">
+          <h1 class="text-white fw-bold">SPARES</h1>
+        </div>
+      </section>
+
+      <section class="brand-product">
+        <div class="container py-4">
+          <h2 class="fw-semibold text-start pro-header mb-4">
+            All Branded Products Are Available Here
+          </h2>
+          <div class="search-form">
+            <form class="search-bar d-flex mx-auto">
+              <span class="text-muted"
+                ><i class="fa-solid fa-magnifying-glass"></i
+              ></span>
+              <input
+                type="text"
+                name="search"
+                id="search"
+                placeholder="search product with brand name..."
+              />
+              <input type="submit" value="Search" />
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="product-details">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-2 mb-4">
+              <div class="filter-section">
+                <h6 class="fw-bold">Vehicle Type</h6>
+                <div class="form-check">
+                  <input type="checkbox" name="form-check-input" id="car" />
+                  <label for="car" name="form-check-label">car</label>
+                </div>
+                <div class="form-check">
+                  <input type="checkbox" name="form-check-input" id="bike" />
+                  <label for="bike" name="form-check-label">Bike</label>
+                </div>
+
+                <h6 class="fw-bold">Body Part</h6>
+                <div class="form-check">
+                  <input type="checkbox" name="form-check-input" id="mirror" />
+                  <label for="car" name="form-check-label">Mirror</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    type="checkbox"
+                    name="form-check-input"
+                    id="steering"
+                  />
+                  <label for="" name="form-check-label">Steering </label>
+                </div>
+                <div class="form-check">
+                  <input type="checkbox" name="form-check-input" id="brake" />
+                  <label for="" name="form-check-label">Brake</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    type="checkbox"
+                    name="form-check-input"
+                    id="seatcover"
+                  />
+                  <label for="" name="form-check-label">Seat Cover</label>
+                </div>
+                <div class="form-check">
+                  <input type="checkbox" name="form-check-input" id="clutch" />
+                  <label for="" name="form-check-label">Clutch</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    type="checkbox"
+                    name="form-check-input"
+                    id="suspension"
+                  />
+                  <label for="" name="form-check-label">Suspension</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    type="checkbox"
+                    name="form-check-input"
+                    id="locksystem"
+                  />
+                  <label for="" name="form-check-label">Lock System</label>
+                </div>
+                <div class="form-check">
+                  <input type="checkbox" name="form-check-input" id="Lights" />
+                  <label for="Lights" name="form-check-label">Lights</label>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-10">
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (39).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                          <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (42).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                          <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (43).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                         <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (44).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                         <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (45).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                         <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (46).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                         <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (47).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                         <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (48).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                          <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (49).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                          <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (50).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                         <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (51).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                         <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="product-card">
+                    <div class="badge-rating">
+                      4.5 <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="badge-offer">10% Off</div>
+                    <img
+                      src="./Image/image (52).png"
+                      class="img-fluid product-image"
+                      alt="Seats"
+                    />
+                    <h6>Soft And Comfortable Seats</h6>
+                    <p class="text-muted mb-1">Brand Name: ABC</p>
+                    <p class="text-muted">Part ID: 1234567890</p>
+                    <div class="prices d-flex justify-content-between">
+                      <div class="price-tag">
+                        <p class="price"><del>₹89.00</del> ₹75.00</p>
+                      </div>
+                      <div class="add-cart">
+                         <a href="cart.html" class="add-btn text-decoration-none"> <i class="fa-solid fa-cart-shopping"></i> ADD</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="car-repair py-5">
+        <div class="container">
+          <div class="row d-flex justify-content-around align-items-center">
+            <div class="col-md-6 col-12">
+              <h2 class="appointment-header">
+                Schedule Your Appointment Today
+              </h2>
+              <p class="appointment-text fw-medium">Call : 1800-12312-9655</p>
+              <p class="appointment-text fw-medium">
+                Email id : carepair123@gmail.com
+              </p>
+              <p class="appointment-subtext">
+                Repair Services That Come With Our Commitment to Quality
+              </p>
+              <button class="appointment-btn mt-4">Book an appointment</button>
+            </div>
+            <div class="col-md-6 col-12">
+              <img
+                src="./Image/Audi-R8-2019-PNG-Image 1.png"
+                alt="audi image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer_section py-5">
+      <div class="container">
+        <div
+          class="row footer_part d-flex justify-content-between align-items-center"
+        >
+          <div class="col-lg-3 col-md-6 col-12">
+            <ul class="footer_items text-center">
+              <li><img src="./Image/Group 1707487140.png" alt="logo" /></li>
+              <li>
+                <p class="items_para mt-2">
+                  Ready to book your car repair and maintenance service with
+                  Carepair Garage? If yes, then get ready to experience the
+                  quality car repair solutions at affordable prices. We are just
+                  one click away if you are looking for excellence in car
+                  servicing and maintenance
+                </p>
+              </li>
+            </ul>
+            <div class="social_icons_list d-flex">
+              <ul class="footer_items d-flex text-center">
+                <li><i class="fa-brands fa-facebook-f"></i></li>
+                <li><i class="fa-brands fa-instagram"></i></li>
+                <li><i class="fa-brands fa-twitter"></i></li>
+                <li><i class="fa-brands fa-youtube"></i></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12">
+            <ul class="footer_items text-center">
+              <li class="fw-bold">Links</li>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Login</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12">
+            <ul class="footer_items text-center">
+              <li class="fw-bold">Service</li>
+              <li><a href="#">Periodic Service </a></li>
+              <li><a href="#">Denting & Painting</a></li>
+              <li><a href="#">Batteries Service </a></li>
+              <li><a href="#">Tyres & Wheels</a></li>
+              <li><a href="#">Others Service</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12">
+            <ul class="contact_list text-center">
+              <li class="fw-bold">Get In Touch</li>
+              <li>
+                <i class="fa-solid fa-phone"></i>Call Us : +91-966-703-4480
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>Email id :
+                carepair123@gmail.com
+              </li>
+              <li>
+                <i class="fa-solid fa-house"></i>309, 3rd Floor, Vipul Agora, MG
+                Road, Sector 28, Gurgaon, Haryana 122002, India
+              </li>
+              <li>
+                <i class="fa-solid fa-calendar"></i>Working Days :Monday -
+                Sunday
+              </li>
+              <li>
+                <i class="fa-solid fa-clock"></i>Working Hours :7.00 AM - 9.00
+                PM
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div
+          class="rights_reserved row d-flex justify-content-between align-self-lg-end"
+        >
+          <div class="col-lg-6 col-12">
+            <ul class="rights_reserved text-center">
+              <li>
+                <p>
+                  <span>&copy;</span>Copyright 2025 Carepair All rights Reserved
+                </p>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-6 col-12">
+            <ul class="rights_reserved text-center">
+              <li>Website design By Namrata</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="./js/testimonial.js"></script>
+  </body>
+</html>

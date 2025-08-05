@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Document</title>
+    <link rel="stylesheet" href="./css/cart.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css"
+    />
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/js/bootstrap.min.js" />
+  </head>
+  <body>
+    <a href="index.html" class="cross-btn">
+      <i class="fa-solid fa-xmark"></i>
+    </a>
+    <section>
+      <div class="container py-5">
+        <h4 class="text-start fw-bold">My Cart</h4>
+        <p class="text-start">We Provide a secure checkout</p>
+        <div class="row">
+          <div class="col-md-6">
+            <textarea
+              class="form-box mb-3"
+              name="message"
+              id="message"
+              cols="30"
+              rows="5"
+              placeholder="Enter Your Full Address"
+            ></textarea>
+            <div class="form-box mb-3">Select Payments Method</div>
+            <div class="payment-mathods">
+              <div class="payment-left">
+                <img src="./Image/image (53).png" alt="upi" />
+                <div class="payment-text">Upi</div>
+              </div>
+
+              <input type="checkbox" name="upi" id="upi" />
+            </div>
+            <div class="payment-mathods">
+              <div class="payment-left">
+                <span> <i class="fa-solid fa-credit-card"></i></span>
+                <div class="payment-text">Card</div>
+              </div>
+              <input type="checkbox" name="card" id="card" />
+            </div>
+            <div class="payment-mathods">
+              <div class="payment-left">
+                <img src="./Image/image (54).png" alt="" />
+                <div class="payment-text">Netbanking</div>
+              </div>
+              <input type="checkbox" name="net" id="net" />
+            </div>
+            <div class="payment-mathods">
+              <div class="payment-left">
+                <span><i class="fa-solid fa-wallet"></i></span>
+                <div class="payment-text">Wallet</div>
+              </div>
+              <input type="checkbox" name="wallet" id="wallet" />
+            </div>
+          </div>
+          <div class="col-md-6">
+            <p>Your Products</p>
+            <div class="product-card mb-3">
+              <h6 class="mb-1">Basic Package</h6>
+              <p class="text-muted">Service Time: 2 Hours</p>
+              <h5 class="mt-2">₹2000/- Months</h5>
+            </div>
+            <div class="total-box d-flex justify-content-between mb-4">
+              <span>Total Amounts</span>
+              <h5 class="fs-5">2000.00</h5>
+            </div>
+            <a class="pay-button text-decoration-none text-center" href="congrats.html">
+              Payment Now <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

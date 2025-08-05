@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Caveat:wght@400..700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Imperial+Script&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playpen+Sans:wght@100..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rouge+Script&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  
+
+}
+.back-btn {
+      background-color: #CAF5FF;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      text-decoration: none;
+    }
+  .back-btn i {
+      font-size: 16px;
+      color: #000;
+    }
+.login-container{
+    width:50%;
+  margin:0 auto;
+  height:100vh;
+  padding:50px;
+
+}
+
+
+.icon i{
+    position:absolute;
+    top:0;
+    left:5;
+    background-color: #CAF5FF;
+    padding:8px 10px;
+    border:none;
+    border-radius: 15px;
+}
+/* .login-form{
+    margin: 0 auto;
+} */
+
+label{
+    display:block;
+    margin-bottom: 10px;
+    
+}
+input[type="email"],input[type="password"]{
+    display:block;
+    width:100%;
+    
+    margin-bottom: 10px;
+    border-radius:8px;
+    padding:8px 10px;
+}
+
+.submitButton{
+    width:50%;
+    margin:10px auto;
+    padding:8px 0;
+    
+    background-color: #2BC0E4;
+    border-radius: 8px;
+    color:white;
+}
+.submitButton:hover{
+    background-color: white;
+    color:#2BC0E4;
+    border:3px solid #2BC0E4;
+}
+.error{
+    color:black;
+}
+@media (max-width: 768px) {
+  .rpwd, .fpwd{
+    text-align: center;
+    flex-direction: row;
+  }
+ 
+}
